@@ -479,6 +479,90 @@ html{scroll-behavior:smooth}
 <div style="display: flex; flex-direction: column; padding: 40px 0 0">
 <h3 style="margin: 0 0 4px; padding-bottom: 12px; border-bottom: 1px solid #f7b84b; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 15px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #f7b84b">November 2026</h3>
 <article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
+<div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Migration</div>
+<div style="flex: 1 1 340px; min-width: 0">
+<h4 style="margin: 0; font-size: 19px; font-weight: 600">Ran a remote blade migration and chassis decommission at a colocation site</h4>
+<dl style="margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Situation</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Migrating Cisco UCS blades at our out-of-state colocation data center, where nobody from our team is on site, during a scheduled 5 to 8 p.m. change window.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Action</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">I ran the migration of two blades to the new fabric interconnect domain remotely, directing the colocation team's hands-on work step by step. I then decommissioned four chassis in the old domain and raised the ticket for the colocation team to move them into the new one.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Result</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Both blades were migrated, all four chassis were decommissioned and ready for the colocation team, and the change closed inside its window.</dd>
+</div>
+</dl>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
+<div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Migration</div>
+<div style="flex: 1 1 340px; min-width: 0">
+<h4 style="margin: 0; font-size: 19px; font-weight: 600">Moved two blade chassis to a new rack and fabric interconnect domain</h4>
+<dl style="margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Situation</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Over three weeks I migrated all 16 blades out of two Cisco UCS chassis in the old 6200-series fabric interconnect domain, leaving both chassis empty.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Action</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Following the same process I had used on earlier chassis moves, I moved both chassis to a new rack and brought them into the new 6400-series fabric interconnect domain.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Result</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Both chassis came up cleanly in the new domain with no issues, ready to take the next wave of blade migrations starting this week.</dd>
+</div>
+</dl>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
+<div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Liberty lab</div>
+<div style="flex: 1 1 340px; min-width: 0">
+<h4 style="margin: 0; font-size: 19px; font-weight: 600">Windows enumeration with built-in command line and PowerShell tools</h4>
+<dl style="margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Course</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">CSIS 341, Information Security Planning: Pentesting and Network Exploitation.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">What I did</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">On a Windows 10 target, I gathered system, user, group, network connection and routing information using only built-in tools (whoami, net user, net localgroup, netstat -ano, route print, arp -a). Then I used PowerShell to inventory available commands and WMI classes and export the findings to files.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Result</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Scored 10/10 with 21 minutes left on a 44-minute clock. I caught a misnamed output file before running the grader, which kept the last check from failing.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Why it matters</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Attackers who gain access lean on the same built-in tools because they blend in with normal admin activity. Knowing what that reconnaissance looks like is how a defender spots it in logs.</dd>
+</div>
+</dl>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
+<div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Liberty lab</div>
+<div style="flex: 1 1 340px; min-width: 0">
+<h4 style="margin: 0; font-size: 19px; font-weight: 600">TryHackMe: offensive and defensive security fundamentals</h4>
+<dl style="margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Course</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">CSIS 110, Introduction to Computer Science: Cybersecurity lab.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">What I did</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Completed the Offensive Security Intro, Defensive Security Intro and Careers in Cyber rooms on TryHackMe, covering how attackers find weaknesses and how a security operations team detects and responds to them.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Result</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">All three rooms completed. The career assessment matched me to Security Analyst, the role I chose for my CSIS 110 research presentation.</dd>
+</div>
+</dl>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
 <div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Troubleshooting</div>
 <div style="flex: 1 1 340px; min-width: 0">
 <h4 style="margin: 0; font-size: 19px; font-weight: 600">Cleared a stuck service profile association after a blade migration</h4>
@@ -541,6 +625,30 @@ html{scroll-behavior:smooth}
 <div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
 <dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Lesson</dt>
 <dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">A local profile is tied to one domain. Moving a blade across domains means globalizing its profile first, with the management IP pool mapped to the new domain's subnet.</dd>
+</div>
+</dl>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
+<div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Liberty lab</div>
+<div style="flex: 1 1 340px; min-width: 0">
+<h4 style="margin: 0; font-size: 19px; font-weight: 600">Manual vulnerability assessment and Windows object auditing</h4>
+<dl style="margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Course</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">CSIS 341, Information Security Planning.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">What I did</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Swept a lab network with nmap and found eight live hosts. One had ports 8000 and 8089 open, and a deeper nmap -A scan identified it as a Windows 10 machine running Splunk 7.0.2. I then enabled object access auditing in Local Security Policy, added an audit entry on the Splunk executable, and confirmed Event 4656 appeared in the Security log when the application was accessed.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Result</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Scored 10/10. The scan also surfaced two findings beyond the task: SMB message signing was not required, and the Splunk management port was still using an expired default certificate.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Lesson</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">A scan is only useful if someone reads past the first open port.</dd>
 </div>
 </dl>
 </div>
@@ -675,13 +783,13 @@ html{scroll-behavior:smooth}
 </div>
 <div style="border: 1px solid #1f3550; padding: 22px 24px">
 <h3 style="margin: 0 0 10px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 500; color: #f7b84b">Vulnerability and patch management</h3>
-<p style="margin: 0; color: #c6d5e4">Read OpenVAS and MBSA scan results, decide what is missing, deploy the updates through WSUS and confirm the fix on the client.</p>
+<p style="margin: 0; color: #c6d5e4">Scan networks with nmap and OpenVAS/GVM, read the results, decide what matters, deploy fixes through WSUS and confirm them on the client.</p>
 <p style="margin: 12px 0 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #93a9c1">Where: Liberty lab</p>
 </div>
 <div style="border: 1px solid #1f3550; padding: 22px 24px">
 <h3 style="margin: 0 0 10px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 500; color: #f7b84b">Threat detection</h3>
-<p style="margin: 0; color: #c6d5e4">Spot and report phishing, triage processes, services and logs with PowerShell, and investigate suspicious infrastructure with OSINT.</p>
-<p style="margin: 12px 0 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #93a9c1">Where: On the job · Home lab</p>
+<p style="margin: 0; color: #c6d5e4">Spot and report phishing, triage processes, services and logs with PowerShell, recognize attacker enumeration with built-in Windows tools, set up object access auditing, and investigate suspicious infrastructure with OSINT.</p>
+<p style="margin: 12px 0 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #93a9c1">Where: On the job · Home lab · Liberty lab</p>
 </div>
 <div style="border: 1px solid #1f3550; padding: 22px 24px">
 <h3 style="margin: 0 0 10px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 500; color: #f7b84b">Systems and data protection</h3>
@@ -800,7 +908,7 @@ html{scroll-behavior:smooth}
 <button type="button" id="gj-copy" style="min-height: 48px; padding: 0 20px; background: transparent; border: 1px solid #2b4767; color: #eef4fa; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; cursor: pointer; border-radius: 3px">Copy email</button>
 <a href="https://gideonjose25.github.io/cybersecurity-homelab" style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 15px; padding: 12px 0">Home lab on GitHub</a>
 </div>
-<p style="margin: 40px 0 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #93a9c1">Gideon Jose · Central Virginia · Last updated November 15, 2026</p>
+<p style="margin: 40px 0 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #93a9c1">Gideon Jose · Central Virginia · Last updated November 24, 2026</p>
 </div>
 </section>
 
