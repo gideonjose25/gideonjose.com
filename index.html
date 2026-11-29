@@ -479,6 +479,34 @@ html{scroll-behavior:smooth}
 <div style="display: flex; flex-direction: column; padding: 40px 0 0">
 <h3 style="margin: 0 0 4px; padding-bottom: 12px; border-bottom: 1px solid #f7b84b; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 15px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #f7b84b">November 2026</h3>
 <article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
+<div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Liberty lab</div>
+<div style="flex: 1 1 340px; min-width: 0">
+<h4 style="margin: 0; font-size: 19px; font-weight: 600">Wrote and stress-tested a Cyber Incident Response Plan</h4>
+<dl style="margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Course</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">CSIS 341, Information Security Planning: CIRP Creation and Disaster.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">What I did</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Built a Cyber Incident Response Plan for a fictional company. I defined the roles (IT services, the incident response team, the point of contact, information owners and users), wrote all ten response phases from detection and triage through evidence preservation, eradication and post-incident review, and added awareness training, communications and compliance sections.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Test</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">I checked the finished plan against a real-world incident report: an administrator opened a phishing attachment on a server, and a zero-day exploit (CVE-2015-2516) took the web server down. The plan did not cover phishing, zero-days or admins reading email on servers, so I added them, along with a patching step in eradication and a staff notification step in communications.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Result</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Scored 10/10. A review at 7/10 also showed that the confirmation and resumption phases were still empty, and completing them closed the gap.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Lesson</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">An incident response plan is only ready once it has been tested against a real incident.</dd>
+</div>
+</dl>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
 <div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Migration</div>
 <div style="flex: 1 1 340px; min-width: 0">
 <h4 style="margin: 0; font-size: 19px; font-weight: 600">Ran a remote blade migration and chassis decommission at a colocation site</h4>
@@ -788,7 +816,7 @@ html{scroll-behavior:smooth}
 </div>
 <div style="border: 1px solid #1f3550; padding: 22px 24px">
 <h3 style="margin: 0 0 10px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 500; color: #f7b84b">Threat detection</h3>
-<p style="margin: 0; color: #c6d5e4">Spot and report phishing, triage processes, services and logs with PowerShell, recognize attacker enumeration with built-in Windows tools, set up object access auditing, and investigate suspicious infrastructure with OSINT.</p>
+<p style="margin: 0; color: #c6d5e4">Spot and report phishing, triage processes, services and logs with PowerShell, recognize attacker enumeration with built-in Windows tools, set up object access auditing, investigate suspicious infrastructure with OSINT, and write incident response plans from detection through post-incident review.</p>
 <p style="margin: 12px 0 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #93a9c1">Where: On the job · Home lab · Liberty lab</p>
 </div>
 <div style="border: 1px solid #1f3550; padding: 22px 24px">
@@ -908,7 +936,7 @@ html{scroll-behavior:smooth}
 <button type="button" id="gj-copy" style="min-height: 48px; padding: 0 20px; background: transparent; border: 1px solid #2b4767; color: #eef4fa; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; cursor: pointer; border-radius: 3px">Copy email</button>
 <a href="https://gideonjose25.github.io/cybersecurity-homelab" style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 15px; padding: 12px 0">Home lab on GitHub</a>
 </div>
-<p style="margin: 40px 0 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #93a9c1">Gideon Jose · Central Virginia · Last updated November 24, 2026</p>
+<p style="margin: 40px 0 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #93a9c1">Gideon Jose · Central Virginia · Last updated November 28, 2026</p>
 </div>
 </section>
 
