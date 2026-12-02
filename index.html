@@ -477,6 +477,49 @@ html{scroll-behavior:smooth}
 </article>
 </div>
 <div style="display: flex; flex-direction: column; padding: 40px 0 0">
+<h3 style="margin: 0 0 4px; padding-bottom: 12px; border-bottom: 1px solid #f7b84b; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 15px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #f7b84b">December 2026</h3>
+<article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
+<div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Troubleshooting</div>
+<div style="flex: 1 1 340px; min-width: 0">
+<h4 style="margin: 0; font-size: 19px; font-weight: 600">Diagnosed migrated chassis that would not come online at a remote colocation site</h4>
+<dl style="margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Situation</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">After the colocation team moved the chassis I had decommissioned into the new fabric interconnect domain, I configured the server ports on both fabric interconnects from my desk to bring them online.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Problem</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">One chassis showed an accessibility problem: both IO modules were unreachable and every fabric interconnect to IO module link was down. A chassis in another domain reported no transceiver present on a port I had configured, which pointed to a mismatch between the configured port and the cabled one.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Action</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">I confirmed the port configuration was correct, then read the IO module faults and event history. They showed the IO modules stuck in a detection loop, restarting discovery about once a minute, with repeated failed firmware auto-upgrades and a discovery policy that did not match the two links cabled per module. I raised tickets for the colocation team with specific physical checks for each chassis.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Open item</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Both chassis are waiting on the physical checks. Next steps are aligning the discovery policy with the cabling and escalating to Cisco TAC if the loop continues.</dd>
+</div>
+</dl>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0;">
+<div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Lifecycle</div>
+<div style="flex: 1 1 340px; min-width: 0">
+<h4 style="margin: 0; font-size: 19px; font-weight: 600">Decommissioned two Cisco Nexus switches from rack to records</h4>
+<dl style="margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">What I did</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Retired two Nexus switches, back-pulled their cabling, and then cleaned up the records in RackTables and the CMDB so the inventory matches what is actually on the floor.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Why it matters</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">A device that is gone from the rack but still in the records misleads the next person who plans capacity, troubleshoots or audits.</dd>
+</div>
+</dl>
+</div>
+</article>
+</div>
+<div style="display: flex; flex-direction: column; padding: 40px 0 0">
 <h3 style="margin: 0 0 4px; padding-bottom: 12px; border-bottom: 1px solid #f7b84b; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 15px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #f7b84b">November 2026</h3>
 <article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
 <div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Networking</div>
@@ -988,7 +1031,7 @@ html{scroll-behavior:smooth}
 <button type="button" id="gj-copy" style="min-height: 48px; padding: 0 20px; background: transparent; border: 1px solid #2b4767; color: #eef4fa; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; cursor: pointer; border-radius: 3px">Copy email</button>
 <a href="https://gideonjose25.github.io/cybersecurity-homelab" style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 15px; padding: 12px 0">Home lab on GitHub</a>
 </div>
-<p style="margin: 40px 0 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #93a9c1">Gideon Jose · Central Virginia · Last updated November 30, 2026</p>
+<p style="margin: 40px 0 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #93a9c1">Gideon Jose · Central Virginia · Last updated December 1, 2026</p>
 </div>
 </section>
 
