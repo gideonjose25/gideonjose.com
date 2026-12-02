@@ -479,6 +479,58 @@ html{scroll-behavior:smooth}
 <div style="display: flex; flex-direction: column; padding: 40px 0 0">
 <h3 style="margin: 0 0 4px; padding-bottom: 12px; border-bottom: 1px solid #f7b84b; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 15px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #f7b84b">November 2026</h3>
 <article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
+<div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Networking</div>
+<div style="flex: 1 1 340px; min-width: 0">
+<h4 style="margin: 0; font-size: 19px; font-weight: 600">Brought up four 25G links and worked around missing parts on a flapping uplink</h4>
+<dl style="margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Situation</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Our network engineer needed four new 25G links between two core switches, plus a fix for a 100G uplink that kept flapping.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Problem</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">There was no spare Cisco 100G cable in stock. A third-party 100G cable I tried was rejected by the switches as unsupported, and the other spares were either 40G-only optics or adapters.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Action</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">I put the original cable back so the uplink stayed up, checked stock part by part and reported what we had to the engineer. I then found two Cisco 40/100G dual-rate BiDi optics on a retired switch and replaced the faulty cable with them and OM4 fiber. For the new links, I seated eight 10/25G optics, ran four OM4 jumpers port to port and labeled both ends.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Result</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">All four 25G links came up. The uplink is now on optics and fiber, and the engineer is watching it for flaps and errors.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Lesson</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Switches can reject transceivers that are not coded for them, so check the coding and the port speed before swapping anything.</dd>
+</div>
+</dl>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
+<div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Hardware</div>
+<div style="flex: 1 1 340px; min-width: 0">
+<h4 style="margin: 0; font-size: 19px; font-weight: 600">Hot-swapped a failed server drive with no downtime, then sanitized it before return</h4>
+<dl style="margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Situation</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">A drive failure alert came in over the weekend on a Cisco UCS C240 M5 rack server.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Action</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">I raised the ticket, collected the replacement drive from Cisco TAC, put the server into maintenance and hot-swapped the drive without shutting it down. I kept the Windows team updated while the RAID array rebuilt, then confirmed the failed drive was a magnetic disk and degaussed it before packing it for the RMA return.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Result</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">The array rebuilt with no downtime, and the failed drive left the site with no recoverable data on it.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Why it matters</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">A failed drive still holds data. Shipping it back to a vendor without sanitizing it first is a data leak waiting to happen.</dd>
+</div>
+</dl>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
 <div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Liberty lab</div>
 <div style="flex: 1 1 340px; min-width: 0">
 <h4 style="margin: 0; font-size: 19px; font-weight: 600">Wrote and stress-tested a Cyber Incident Response Plan</h4>
@@ -806,7 +858,7 @@ html{scroll-behavior:smooth}
 </div>
 <div style="border: 1px solid #1f3550; padding: 22px 24px">
 <h3 style="margin: 0 0 10px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 500; color: #f7b84b">Networking</h3>
-<p style="margin: 0; color: #c6d5e4">Switch port mapping and structured copper and fiber cabling, IP address management in Infoblox, and troubleshooting DNS and duplicate-IP faults in an enterprise environment with firewalls and load balancers.</p>
+<p style="margin: 0; color: #c6d5e4">Switch port mapping, structured copper and fiber cabling, 25G to 100G optics and transceiver compatibility, IP address management in Infoblox, and troubleshooting DNS and duplicate-IP faults in an enterprise environment with firewalls and load balancers.</p>
 <p style="margin: 12px 0 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #93a9c1">Where: On the job · CCNA</p>
 </div>
 <div style="border: 1px solid #1f3550; padding: 22px 24px">
@@ -936,7 +988,7 @@ html{scroll-behavior:smooth}
 <button type="button" id="gj-copy" style="min-height: 48px; padding: 0 20px; background: transparent; border: 1px solid #2b4767; color: #eef4fa; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; cursor: pointer; border-radius: 3px">Copy email</button>
 <a href="https://gideonjose25.github.io/cybersecurity-homelab" style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 15px; padding: 12px 0">Home lab on GitHub</a>
 </div>
-<p style="margin: 40px 0 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #93a9c1">Gideon Jose · Central Virginia · Last updated November 28, 2026</p>
+<p style="margin: 40px 0 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #93a9c1">Gideon Jose · Central Virginia · Last updated November 30, 2026</p>
 </div>
 </section>
 
@@ -1029,6 +1081,8 @@ html{scroll-behavior:smooth}
       'retired 700+ end-of-life hardware units',
       'traced a duplicate IP from IPAM to the switch port',
       'rolled out drive encryption across the Lenovo fleet',
+      'brought up four 25G links between core switches',
+      'hot-swapped a failed drive with zero downtime',
       'building domain controllers for a six-server, three-site rollout',
       'verified gideonjose.com against domain takeover'
     ];
