@@ -479,6 +479,90 @@ html{scroll-behavior:smooth}
 <div style="display: flex; flex-direction: column; padding: 40px 0 0">
 <h3 style="margin: 0 0 4px; padding-bottom: 12px; border-bottom: 1px solid #f7b84b; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 15px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #f7b84b">December 2026</h3>
 <article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
+<div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Liberty lab</div>
+<div style="flex: 1 1 340px; min-width: 0">
+<h4 style="margin: 0; font-size: 19px; font-weight: 600">Compromise assessment of a Windows host with CrowdStrike CrowdResponse</h4>
+<dl style="margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Course</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">CSIS 341, Information Security Planning: Compromise Assessment with CrowdResponse.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">What I did</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">From an elevated command prompt on a suspect Windows host, I used CrowdResponse to collect seven sets of evidence: a full listing of the Windows directory, loaded drivers, open handles, prefetch records, running processes, a malware scan and the startup entries in the HKLM Run registry key. I then searched the output for the indicators of compromise named in the case.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Analysis</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Neither indicator appeared in the HKLM Run key. That rules out one common persistence point, but not the others, such as the per-user Run key, services, scheduled tasks or drivers. A search for one indicator matched VSSVC.exe, but that is the legitimate Volume Shadow Copy Service, running as SYSTEM from System32. I recorded it as a false positive caused by a partial name match.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Result</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Scored 10/10 against a 47-minute clock.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Lesson</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">A name match is not a detection. Before calling a process malicious, check its path, parent process, signature and hash.</dd>
+</div>
+</dl>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
+<div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Liberty project</div>
+<div style="flex: 1 1 340px; min-width: 0">
+<h4 style="margin: 0; font-size: 19px; font-weight: 600">Turned my pseudocode into a tested, input-validated Python program</h4>
+<dl style="margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Course</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">CSIS 110, Introduction to Computer Science: Python Programming Assignment.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">What I did</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Converted my pseudocode design, which scored 40/40, into a Python grade calculator. It collects a student&#39;s name, course and two exam scores, averages them, assigns the letter grade and pass/fail status in a single decision chain, and prints a personalized report.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Input handling</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Non-numeric scores are caught with try/except instead of crashing the program, scores outside 0 to 100 are rejected, and blank names or course titles are asked for again.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Testing</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">I ran it against boundary cases: an 89.95 average stays a B because there is no rounding, a 59.5 fails, and invalid and blank entries are handled. The testing exposed several bugs, including one that crashed the program only for failing students, and I fixed them all before I submitted.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Result</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">All test cases passed. Submitted early; grade pending.</dd>
+</div>
+</dl>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
+<div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Troubleshooting</div>
+<div style="flex: 1 1 340px; min-width: 0">
+<h4 style="margin: 0; font-size: 19px; font-weight: 600">Recovered a locked Lenovo server at a remote site with an out-of-band factory reset</h4>
+<dl style="margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Situation</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">A new Lenovo ThinkSystem V4 server at our out-of-state colocation site asked for a UEFI administrator password that nobody on the team had set. That blocked System Setup, so I could not configure drive encryption or install the OS.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Problem</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">The documented fixes did not work. The standard OneCLI recovery setting does not exist on the newer XCC3 management controller, and the system board switch for passwords only bypasses the power-on password, not the administrator password.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Action</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">I opened a Lenovo support case with service data and had the colocation team photograph the switch blocks and return them to the documented default. Once Lenovo recommended a factory reset, I scheduled the work with the colocation team, sent the Redfish reset-to-defaults call from my desk and talked the on-site tech through bringing the management network back up from a crash cart.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Result</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">The server booted into System Setup with no password prompt and came back online, and I moved on to its firmware updates. At my manager&#39;s request, I wrote the process up as a runbook so the next person can do it in one change window.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Open item</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">The reset also wiped the factory-installed license that enables the remote console. I identified the license tier from a sister server, and Lenovo will reissue the key once our proof of purchase is located. The runbook now says to export license keys before any reset.</dd>
+</div>
+</dl>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
 <div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Troubleshooting</div>
 <div style="flex: 1 1 340px; min-width: 0">
 <h4 style="margin: 0; font-size: 19px; font-weight: 600">Diagnosed migrated chassis that would not come online at a remote colocation site</h4>
@@ -545,6 +629,34 @@ html{scroll-behavior:smooth}
 <div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
 <dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Lesson</dt>
 <dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Switches can reject transceivers that are not coded for them, so check the coding and the port speed before swapping anything.</dd>
+</div>
+</dl>
+</div>
+</article>
+<article style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 20px 0; border-bottom: 1px solid #1f3550;">
+<div style="flex: 0 0 130px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; color: #93a9c1; padding-top: 3px">Liberty research</div>
+<div style="flex: 1 1 340px; min-width: 0">
+<h4 style="margin: 0; font-size: 19px; font-weight: 600">Evaluated a study on using large language models for SOC alert triage</h4>
+<dl style="margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Course</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">CSIS 110, Introduction to Computer Science: Research Analysis.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">What I did</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Critically reviewed a 2026 peer-reviewed study (Rieger et al., <i>Expert Systems with Applications</i>) that tested eight general-purpose large language models against traditional machine learning classifiers on classifying and prioritizing SIEM alerts.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Findings</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Most of the models caught over 90% of real threats, but they flagged far too many false positives and struggled to rank alerts by priority. A simple linear classifier had the best overall balance. I argued that a 178-alert lab dataset supports the authors&#39; conclusion only as an early baseline, not as proof that the models are ready for a live SOC.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Result</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Scored 100/100. The instructor singled out the critical evaluation and the privacy and ethics argument.</dd>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 16px">
+<dt style="flex: 0 0 110px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #f7b84b; padding-top: 3px">Why it matters</dt>
+<dd style="margin: 0; flex: 1 1 260px; min-width: 0; color: #c6d5e4">Alert triage is most of a Tier 1 analyst&#39;s day. AI tools can speed it up, but only if analysts check what the tools flag instead of trusting them blindly.</dd>
 </div>
 </dl>
 </div>
@@ -1031,7 +1143,7 @@ html{scroll-behavior:smooth}
 <button type="button" id="gj-copy" style="min-height: 48px; padding: 0 20px; background: transparent; border: 1px solid #2b4767; color: #eef4fa; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 14px; cursor: pointer; border-radius: 3px">Copy email</button>
 <a href="https://gideonjose25.github.io/cybersecurity-homelab" style="font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 15px; padding: 12px 0">Home lab on GitHub</a>
 </div>
-<p style="margin: 40px 0 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #93a9c1">Gideon Jose · Central Virginia · Last updated December 1, 2026</p>
+<p style="margin: 40px 0 0; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 13px; color: #93a9c1">Gideon Jose · Central Virginia · Last updated December 4, 2026</p>
 </div>
 </section>
 
@@ -1123,6 +1235,8 @@ html{scroll-behavior:smooth}
       'migrated chassis, blades and rack servers to a new FI domain',
       'retired 700+ end-of-life hardware units',
       'traced a duplicate IP from IPAM to the switch port',
+      'cleared a locked UEFI password with an out-of-band Redfish reset',
+      'assessed a Windows host for compromise with CrowdResponse',
       'rolled out drive encryption across the Lenovo fleet',
       'brought up four 25G links between core switches',
       'hot-swapped a failed drive with zero downtime',
